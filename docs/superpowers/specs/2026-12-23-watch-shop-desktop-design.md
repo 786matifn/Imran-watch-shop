@@ -33,7 +33,7 @@ Online store, direct FBR integration, automatic WhatsApp API, second branch.
 - Losing records when the computer fails.
 
 ## Constraints
-One shop, one computer (assumed), Windows.
+One shop, one computer (assumed), Windows. Screens and receipts in English.
 
 ## Approaches
 1. Native desktop app: simple and offline, but much is rewritten to go online.
@@ -46,5 +46,5 @@ Libraries, database, screen layout, installer. Prices and quantities must stay
 consistent if power fails mid-sale.
 
 ## Open questions for the shopkeeper
-FBR registration; language of screens and receipts (default: English screens and
-receipts); Windows version; printer and scanner models.
+FBR registration;
+Windows version; printer and scanner models.
